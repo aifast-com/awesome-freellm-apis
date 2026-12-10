@@ -162,6 +162,7 @@ These providers offer a **permanently free tier** — no credit card required fo
 | Grok (xAI) | 2 | Registration | 131K | Text | <a href="https://console.x.ai/" target="_blank" rel="noopener">→</a> |
 | SiliconFlow | 2 | No | 0 | Text | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">→</a> |
 | Ollama Cloud | 2 | No | 1M | Multimodal | <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">→</a> |
+| SambaNova Cloud | 2 | No | 256K | Text, Image | <a href="https://cloud.sambanova.ai/apis" target="_blank" rel="noopener">→</a> |
 | Cline | 2 | Registration | 0 | Text, Vision | - |
 <!-- END_PERMANENT_FREE -->
 
@@ -202,6 +203,7 @@ Providers that periodically renew free credits.
 | Grok (xAI) | `https://api.x.ai/v1` | <a href="https://console.x.ai/" target="_blank" rel="noopener">Get Key →</a> | Registration |
 | SiliconFlow | `https://api.siliconflow.cn/v1` | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">Get Key →</a> | No |
 | Ollama Cloud | `https://ollama.com/v1` | <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">Get Key →</a> | No |
+| SambaNova Cloud | `https://api.sambanova.ai/v1` | <a href="https://cloud.sambanova.ai/apis" target="_blank" rel="noopener">Get Key →</a> | No |
 | Cline | - | - | Registration |
 <!-- END_QUICK_REF -->
 
